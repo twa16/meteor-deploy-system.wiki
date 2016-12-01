@@ -4,9 +4,9 @@
 
 2. A Deployment struct is made and saved without a containerID and with the status "Deploying"
 
-3. An NginxConfig struct is made with IsHttps, Destination, and DeploymentID set.
-
 4. A docker container is created for the application.
+
+3. An NginxConfig struct is made with IsHttps, Destination, and DeploymentID
 
 5. The Deployment has its ContainerID set
 
